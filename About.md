@@ -13,6 +13,6 @@ Phase 2 (Date): Initial product strategy is formed. Federal groups interested in
 Phase 3 (current): Product strategy is refined, outreach efforts expand. Goal is on building demand for this tool from nice-to-have to need-to-have.
 
 Important Links:
-Where we're going _[Insert roadmap]_
-How we're building [Site Scanner public Github repository](https://github.com/18F/site-scanning/tree/master)
-Who we're working with _[Insert relationship network]_
+* Where we're going _[Insert roadmap]_
+* How we're building [Site Scanner public Github repository](https://github.com/18F/site-scanning/tree/master)
+* Who we're working with _[Insert relationship network]_
