@@ -1,0 +1,1 @@
+Site Scanner is currently in its beta version. This development project is funded by [GSA's 10x program](https://18f.gsa.gov/tags/10x/) for technology-focused ideas from federal employees. Want to learn more? [Take a behind-the-scenes look here](https://github.com/18F/site-scanning/tree/master).
