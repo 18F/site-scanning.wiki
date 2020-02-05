@@ -12,4 +12,4 @@ This means no manual scanning legwork and more robust insights into what's behin
 
 [Latest releases]
 
-Site Scanner is being developed through a federal project funded by [GSA's 10x program](https://18f.gsa.gov/tags/10x/) for technology-focused ideas from federal employees. For a behind-the-scenes look at how we're building Site Scanner, check out our [public GitHub repos](https://github.com/18F/site-scanning/tree/master).
+Site Scanner is being developed through a federal project funded by [GSA's 10x program](https://18f.gsa.gov/tags/10x/) for technology-focused ideas from federal employees. Want to learn more about this project? [Here's your behind-the-scenes tour](https://github.com/18F/site-scanning/tree/master).
