@@ -1,0 +1,1 @@
+_[contact info, join mailing list, attend public prez]_
