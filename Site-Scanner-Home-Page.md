@@ -1,5 +1,5 @@
 _[Navigation Bar_
-_1. About: Project docs (vision, strategy, roadmap, timeline, relationship network) + link to tech docs (GH repo)_
+1. _About: Project docs (vision, strategy, roadmap, timeline, relationship network) + link to tech docs (GH repo)_
 1. _Get started: scans + prez layers_
 1. _Help us build: current priorities, ideas we've already gotten (GH issues backlog), how to submit a new idea_
 1. _Get in touch: contact info, join mailing list, attend public prez]_
