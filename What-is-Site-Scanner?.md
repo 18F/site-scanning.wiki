@@ -8,4 +8,8 @@ Employees don’t scan sites; they instantly access an expanded set of daily-upd
 
 This means no manual scanning legwork and more robust insights into what's behind any domain.
 
-Here's a demo of the Site Scanner in action.
+[Here's a demo of the Site Scanner in action.]
+
+[Latest releases]
+
+Site Scanner is being developed through funding from [GSA's 10x program](https://18f.gsa.gov/tags/10x/) for technology-focused ideas from federal employees.
