@@ -4,7 +4,7 @@ There are over 150 federal domains in existence. Ensuring sites maintain particu
 
 Enter Site Scanner.
 
-Employees don’t scan sites; they instantly access an expanded set of daily-updated scan data for any federal domain. They can filter data for specific analysis and reporting.
+Employees don’t scan sites; they instantly access an expanded set of automatically-run scan data for any federal domain. The data is stored in the cloud for easy access from anywhere. They can filter data for specific analysis and reporting. 
 
 This means no manual scanning legwork and more robust insights into what's behind any domain.
 
@@ -12,4 +12,4 @@ This means no manual scanning legwork and more robust insights into what's behin
 
 [Latest releases]
 
-Site Scanner is being developed through funding from [GSA's 10x program](https://18f.gsa.gov/tags/10x/) for technology-focused ideas from federal employees.
+Site Scanner is being developed through a federal project funded by [GSA's 10x program](https://18f.gsa.gov/tags/10x/) for technology-focused ideas from federal employees. For a behind-the-scenes look at how we're building Site Scanner, check out our [public GitHub repos](https://github.com/18F/site-scanning/tree/master).
