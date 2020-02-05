@@ -10,6 +10,8 @@ This means no manual scanning legwork and more robust insights into what's behin
 
 [Here's a demo of the Site Scanner in action.]
 
+[Here's a downloadable flyer about Site Scanner.]
+
 [Latest releases]
 
 Site Scanner is being developed through a federal project funded by [GSA's 10x program](https://18f.gsa.gov/tags/10x/) for technology-focused ideas from federal employees. Want to learn more about this project? [Here's your behind-the-scenes tour](https://github.com/18F/site-scanning/tree/master).
