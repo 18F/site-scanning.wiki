@@ -1,4 +1,4 @@
-_[Navigation Bar_
+_Navigation Bar_
 1. _About_
 1. _Get started_
 1. _Help us build_
