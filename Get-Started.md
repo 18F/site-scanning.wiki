@@ -1,6 +1,7 @@
 Site Scanner checks each federal domain on the server side and client side.
 
 Server side = server response and the site's back-end
+
 Client side = load times, source code, website design
 
 Currently, the tool offers two types of scans to do this: the 200 scan and the USWDS scan.
