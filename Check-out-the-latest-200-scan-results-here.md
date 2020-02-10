@@ -17,4 +17,4 @@ Column headers (each sort-able except download)
 1. /sitemap.xml status
 1. Agency
 1. Organization
-1. Downloadable data file
+1. Downloadable full data file (which has details for each status i.e code.json also includes Target URL,Status	Response Code, Final URL, Content Type, json Items, File Size (B), Code.gov Measurement Type)
