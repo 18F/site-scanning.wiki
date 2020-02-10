@@ -8,7 +8,7 @@ Currently, the tool offers two types of scans to do this: the 200 scan and the U
 200 scan  
 What: checks each domain for the presence or absence of a variety of different files/pages at a specific location. Supported files/pages include /code.json, /data.json, /data, /developer, /digitalstrategy, /open, /privacy, /robots.txt, and /sitemap.xml.  
 How: checks for the 200 server response code from the domain's specific URL, which means the file/page exists at that location and loads successfully.  
-Why: A 200 response code basically assures us that when someone requests information, they're going to get it.
+Why: A 200 response code basically assures us that when someone requests information, they're going to get it.  
 [Check out the latest 200 scan results here](https://site-scanning.app.cloud.gov/search200/)
 
 USWDS scan  
