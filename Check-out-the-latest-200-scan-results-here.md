@@ -1,6 +1,6 @@
 # 200 Scan Results
 
-Filter by [Domain, Statuses, Agency, Organization]: select Yes/No
+Filter by [Domain, Statuses, Agency, Organization]: select Yes/No  
 Search for older results: select date (in last 30 days)
 
 Column headers (each sort-able except download)
