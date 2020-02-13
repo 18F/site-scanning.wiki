@@ -4,7 +4,7 @@ _Navigation Bar_
 1. _Help us build_
 1. _Get in touch_
 
-**On demand analysis of any federal government domain.**
+**On-demand analysis of any federal government domain.**
 
 There are over 150 federal domains in existence. Ensuring sites maintain particular website design and maintenance standards is critical to safe, secure, and useful public sites. Federal employees interested in analyzing the standards in use on a site used to have to scan them manually, with all the legwork that entails. If someone else wanted to build off their analysis, they had to start from scratch.
 
